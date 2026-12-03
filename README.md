@@ -14,7 +14,7 @@ Run in order (from any directory):
 ```bash
 python3 scripts/1_sequence_alignment.py
 python3 scripts/2_structural_alignment.py
-python3 scripts/3_ta_vs_ctag_residues.py            # or: ... 183 190  (any Mos1 range, printed only)
+python3 scripts/3_ta_vs_ctag_residues.py
 ```
 
 ## Scripts
@@ -23,7 +23,7 @@ python3 scripts/3_ta_vs_ctag_residues.py            # or: ... 183 190  (any Mos1
 - `2_structural_alignment.py`: TM-aligns each AF3 model to Mos1 (whole protein and per domain) → `output/2_structural_alignment/`
 - `3_ta_vs_ctag_residues.py`: residues aligned to key Mos1 positions → `output/3_ta_vs_ctag/`
 
-## Dependencies (not in this folder)
+## Requirements
 
 Python 3.12.2, Biopython 1.87, Matplotlib 3.11.2, MAFFT v7.505 (`mafft` on
 `$PATH`), IQ-TREE 3.1.4 (`$IQTREE_BIN`, default
